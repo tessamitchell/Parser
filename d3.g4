@@ -4,11 +4,10 @@ start : (line)+ EOF;
 
 line : assign | ifStatement | whileLoop | forLoop| NEWLINE ;
 
-assign : VARIABLE ASSIGN_OP expression ;
+assign : VARIABLE ASSIGN_OP (array | expression) ;
 
-expression : array 
-            | data OPERATOR expression
-            | data ;
+expression :  data | data OPERATOR expression
+            | '(' expression ')' ;
 
 array : '[' (data',')* data ']' ;
 data : BOOLEAN | VARIABLE | STRING | INTEGER | FLOAT  ;
@@ -24,9 +23,9 @@ whileLoop : 'while' condition ':' block ;
 
 forLoop : 'for' VARIABLE 'in' (array | VARIABLE | 'range' '(' data (',' data)* ')') ':' block ;
     
-condition : BOOLEAN |(data 
-        ((CONDITIONAL_OP | LOGIC) data)* | ('('(LOGIC data)*')') | LOGIC)* 
-        | '(' condition ')';
+condition : BOOLEAN |(expression 
+        ((CONDITIONAL_OP | LOGIC) expression)* | ('('(LOGIC data)*')') | LOGIC)* 
+         | '(' condition ')';
 
 ASSIGN_OP : '=' 
         | '+=' 
