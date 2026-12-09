@@ -25,7 +25,8 @@ whileLoop : 'while' condition ':' block ;
 forLoop : 'for' VARIABLE 'in' (array | VARIABLE | 'range' '(' data (',' data)* ')') ':' block ;
     
 condition : BOOLEAN |(data 
-        ((CONDITIONAL_OP | LOGIC) data)* | ('('(LOGIC data)*')') | LOGIC)*;
+        ((CONDITIONAL_OP | LOGIC) data)* | ('('(LOGIC data)*')') | LOGIC)* 
+        | '(' condition ')';
 
 ASSIGN_OP : '=' 
         | '+=' 
