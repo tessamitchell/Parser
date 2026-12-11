@@ -23,9 +23,11 @@ whileLoop : 'while' condition ':' block ;
 
 forLoop : 'for' VARIABLE 'in' (array | VARIABLE | 'range' '(' data (',' data)* ')') ':' block ;
     
-condition : BOOLEAN |(expression 
-        ((CONDITIONAL_OP | LOGIC) expression)* | ('('(LOGIC data)*')') | LOGIC)* 
-         | '(' condition ')';
+condition :  BOOLEAN | data
+        | '(' condition ')'
+        | 'not' condition
+        | expression CONDITIONAL_OP expression
+        | condition LOGIC condition;
 
 ASSIGN_OP : '=' 
         | '+=' 
@@ -45,7 +47,7 @@ CONDITIONAL_OP : '>'
                 | '<='
                 | '=='
                 | '!=';
-LOGIC : 'and' | 'or' | 'not';
+LOGIC : 'and' | 'or';
 
 BOOLEAN : 'True' | 'False' ;
 VARIABLE : [a-zA-Z_]+[a-zA-Z0-9_]* ;
