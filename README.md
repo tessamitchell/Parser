@@ -8,8 +8,13 @@ In this project, we implemented a parser for the Python programming Language usi
     
 ## How To Use Provided Code Files
 
-If running in the terminal (cmd prompt), download ANTLR4 and the latest version of Python. Then, run the following commands to compile, print the parse tree as text, and display and export the parse tree as PNG:
+### Method 1: Terminal
+If running in the terminal (cmd prompt), make sure you have ANTLR4 and the latest version of Python installed. 
+Instructions on ANTLR installation can be found [here](https://github.com/antlr/antlr4/blob/master/doc/getting-started.md).
+Then, run the following commands to compile, print the parse tree as text, and display and export the parse tree as PNG:
 ```
+    # Compiles g4 file and generates Lexer and Parser code
+
     antlr4 -Dlanguage=Python3 d3.g4
 
     # Prints Parse tree in the terminal
@@ -20,14 +25,15 @@ If running in the terminal (cmd prompt), download ANTLR4 and the latest version 
 
     antlr4-parse d3.g4 start -gui project_deliverable_3.py
 ```
+### Method 2: Browser
 
-  If you are using the web-based ANTLR Lab website (http://lab.antlr.org/), follow the instructions below:
-  
-    1. Once the website is loaded go to the lexer tab and clear all the code. The result should be a blank section.
-    2. From here clear the example parser code and paste in the .g4 file desired from the parser repo. 
-    3. Moving over to the right side of the page, clear the example python code and paste in take a corresponding project deliverable file that goes with the .g4 file.
-    4. From here make sure to change the start rule from "program" to "start" and you are good to run the code.
-    5. If you want to see how it each stage (or .g4 file) handles other deliverables feel free to mix and match which files are put in their respective sections. 
+
+1. Navigate to the web-based ANTLR Lab website [http://lab.antlr.org/](http://lab.antlr.org/)
+2. Once the website is loaded go to the Lexer tab and clear all the code. The result should be a blank section.
+3. From here, go to the Parser tab, clear the example parser code and paste in the .g4 file desired from the parser repo (d3.g4 is completed project). 
+4. Moving over to the right side of the page, clear the example python code and paste in take a corresponding project deliverable file that goes with the .g4 file (project_deliverable_3.py goes with d3.g4).
+5. From here make sure to change the start rule from "program" to "start" and you are good to run the code.
+6. If you want to see how it each stage (or .g4 file) handles other deliverables feel free to mix and match which files are put in their respective sections. 
 
  Libraries used and versions
 
