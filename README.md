@@ -6,7 +6,7 @@ Code developed by Gina Hua, Tessa Mitchell, and Jenaya Monroe
 
 In this project, we implemented a parser for the Python programming Language using ANTLR. Included in this repo is both the ANTLR code we put together and the Python code that we used to test its efficacy. This is not a complete Python parser, but there are specific features which can be found in the .py files that our code can handle. The output for this is a parse tree for the parser showing how everything is processed and it is intended to work for Python 3.x. 
     
-## Setup Steps
+## How To Use Provided Code Files
 
 If running in the terminal (cmd prompt), download ANTLR4 and the latest version of Python. Then, run the following commands to compile, print the parse tree as text, and display and export the parse tree as PNG:
 ```
@@ -29,13 +29,6 @@ If running in the terminal (cmd prompt), download ANTLR4 and the latest version 
     4. From here make sure to change the start rule from "program" to "start" and you are good to run the code.
     5. If you want to see how it each stage (or .g4 file) handles other deliverables feel free to mix and match which files are put in their respective sections. 
 
-
-  # if you are using an antlr set up through a terminal or IDE set up (specifically VSCode) use the following instructions:
-      # libraries required
-      # what environment is needed
-      
-
-#How to use:
-
+ Libraries used and versions
 
 # Link to video demo below:
