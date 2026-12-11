@@ -1,15 +1,16 @@
 # Parser
     
-    # code developed by Gina Hua, Tessa Mitchell, and Jenaya Monroe
+    # Code developed by Gina Hua, Tessa Mitchell, and Jenaya Monroe
 
 # Project Description:
 
-    # In this project we implemented a parser for the Python programming Language using ANTLR. Included in this repo is both the ANTLR code we put together and the python code that we used to test its efficacy. This is not a complete python parser but there are specific features which can be found in the .py files that our code can handle. The output for this is a parse tree for the parser showing how everything is processed and it is intended to work for python 3.x.
+    # In this project, we implemented a parser for the Python programming Language using ANTLR. Included in this repo is both the ANTLR code we put together and the Python code that we used to test its efficacy. This is not a complete Python parser, but there are specific features which can be found in the .py files that our code can handle. The output for this is a parse tree for the parser showing how everything is processed and it is intended to work for Python 3.x.
     
 # Set up Steps:
-  # In the terminal (cmd prompt), run the following commands:
-    antlr4 -Dlanguage=Python3 d3.g4   
+  # In the terminal (cmd prompt), run the following commands to compile, print the parse tree as text, and display and export the parse tree as PNG:
+    antlr4 -Dlanguage=Python3 d3.g4  
     python driver.py project_deliverable_3.py
+    antlr4-parse d3.g4 start -gui project_deliverable_3.py  
 
   # if you are using (http://lab.antlr.org/) follow the instructions below:
   
