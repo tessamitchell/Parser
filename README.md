@@ -37,17 +37,17 @@ Then, run the following commands to compile, print the parse tree as text, and d
 
 ### Libraries and Tool Versions
 
-For Python:
-
-python 3.x is the base version needed to run.
-
-We used python 3.13.5, python 3.12.6, and python 3.12.0 in our testing
-
-For ANTLR:
-
-antlr4-tools 0.2.2 
-
-antlr4-python3-runtime 4.13.2
+    For Python:
+    
+        python 3.x is the base version needed to run.
+        
+        We used python 3.13.5, python 3.12.6, and python 3.12.0 in our testing
+    
+    For ANTLR:
+    
+        antlr4-tools 0.2.2 
+    
+        antlr4-python3-runtime 4.13.2
 
 
 # Link to video demo below:
