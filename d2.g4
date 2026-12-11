@@ -1,4 +1,4 @@
-grammar d1;
+grammar d2;
 
 start : (assign | ifStatement | NEWLINE)+ EOF;
 
