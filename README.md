@@ -9,9 +9,11 @@ In this project, we implemented a parser for the Python programming Language usi
 ## Setup Steps
 
 If running in the terminal (cmd prompt), run the following commands to compile, print the parse tree as text, and display and export the parse tree as PNG:
+```
     antlr4 -Dlanguage=Python3 d3.g4  
     python driver.py project_deliverable_3.py
-    antlr4-parse d3.g4 start -gui project_deliverable_3.py  
+    antlr4-parse d3.g4 start -gui project_deliverable_3.py
+```
 
   If you are using the web-based ANTLR Lab website (http://lab.antlr.org/), follow the instructions below:
   
